@@ -1,5 +1,5 @@
 # BetterHeadsAPI
-BetterHeadsAPIcan be used to make some checks easily.
+BetterHeadsAPI can be used to make some checks easily.
 ## `com.alonsoaliaga.betterheads.api.BetterHeadsAPI`
 ### Available methods
 ### `List<String> getCategories()`
