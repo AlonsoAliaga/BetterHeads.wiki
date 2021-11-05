@@ -21,7 +21,9 @@ Must be a valid unique id. Create a random one [clicking here](https://alonsoali
 ## Category
 Must be a valid category or a custom category identifier. Read [Add custom categories](https://github.com/AlonsoAliaga/AlonsoLevels/wiki/Add-custom-categories) for more info.
 ## Texture
-Must be a **valid base64 texture**. If you want to use your own skin use the following link:\
+Must be a **valid base64 texture**. If you want to use your own skin you have two options:\
++ Join our **[Support server](https://alonsoaliaga.com/discord)** and type `?texture` in `#bot-commands-🤖` channel and follow instructions.
++ Follow steps below:
 `https://sessionserver.mojang.com/session/minecraft/profile/ADD-YOUR-UUID-HERE` **<- Don't forget to use your own uuid.**\
 If you don't know what's your UUID open [this site](https://links.alonsoaliaga.com/NameMC) and search your premium username.\
 Click on your player and that's your **premium UUID**!\
