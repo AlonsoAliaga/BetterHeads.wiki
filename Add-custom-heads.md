@@ -104,7 +104,7 @@ Heads: #This already exists
     - BetterHeads
     - AlonsoAliaga
 ```
-Now our head **is ready** to be used! Players can purchase it and it's located in the category we selected for it!
-**You can see how it will look like in game for players!**
-![Example of my head](https://)
+Now our head **is ready** to be used! Players can purchase it and it's located in the category we selected for it!\
+**You can see how it will look like in game for players!**\
+![Example of my head](https://i.imgur.com/acaBdfp.png)
 ## :warning: **Remember that you must use a valid category or a custom category otherwise won't be displayed.**
