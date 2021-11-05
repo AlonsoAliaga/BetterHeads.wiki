@@ -23,8 +23,9 @@ Must be a valid category or a custom category identifier. Read [Add custom categ
 ## Texture
 Must be a **valid base64 texture**. If you want to use your own skin you have two options:\
 + Join our **[Support server](https://alonsoaliaga.com/discord)** and type `?texture` in `#bot-commands-🤖` channel and follow instructions.
-+ Follow steps below:
-`https://sessionserver.mojang.com/session/minecraft/profile/ADD-YOUR-UUID-HERE` **<- Don't forget to use your own uuid.**\
++ Follow steps below.
+
+Open this site: `https://sessionserver.mojang.com/session/minecraft/profile/ADD-YOUR-UUID-HERE` **<- Don't forget to use your own uuid.**\
 If you don't know what's your UUID open [this site](https://links.alonsoaliaga.com/NameMC) and search your premium username.\
 Click on your player and that's your **premium UUID**!\
 Once you use your UUID in the link, something like this will be returned:
