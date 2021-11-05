@@ -3,7 +3,7 @@
 ## Features
 + [Features list](https://www.spigotmc.org/resources/83060/)
 ## Getting started
-+ [Add custom heads](https://github.com/AlonsoAliaga/AlonsoLevels/wiki/Add-custom-heads)
-+ [Add custom categories](https://github.com/AlonsoAliaga/AlonsoLevels/wiki/Add-custom-categories)
++ [Add custom heads](https://github.com/AlonsoAliaga/BetterHeads/wiki/Add-custom-heads)
++ [Add custom categories](https://github.com/AlonsoAliaga/BetterHeads/wiki/Add-custom-categories)
 ## Developer API
 + [BetterHeadsAPI](https://github.com/AlonsoAliaga/BetterHeads/wiki/BetterHeadsAPI)
