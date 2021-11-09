@@ -73,7 +73,8 @@ We now have to delete ALL SPACES like this:
 ```
 Now open [this site](https://alonsoaliaga.com/Base64Encode) and paste it there. Click **ENCODE** and copy the result in "Texture" section!
 ```
-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvODkxZDE1YzFiNzQxMDU5N2EzNDZjMWZmMjljMDk3NmY5OTZkMjRiMTJjOGI5Y2ZlZDFjYjBkMDVmNzMyMjk1OSJ9fX0=```
+eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvODkxZDE1YzFiNzQxMDU5N2EzNDZjMWZmMjljMDk3NmY5OTZkMjRiMTJjOGI5Y2ZlZDFjYjBkMDVmNzMyMjk1OSJ9fX0=
+```
 # Tags
 This are the tags you want for your head. Tags will be used when players search for heads with `/betterheads search` command.\
 In my case I want the following tags: Purple hair, Staff member, Developer, BetterHeads, AlonsoAliaga\
