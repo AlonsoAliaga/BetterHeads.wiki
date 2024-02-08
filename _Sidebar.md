@@ -6,5 +6,6 @@
 + [Commands](https://github.com/AlonsoAliaga/BetterHeads/wiki/Commands)
 + [Add custom heads](https://github.com/AlonsoAliaga/BetterHeads/wiki/Add-custom-heads)
 + [Add custom categories](https://github.com/AlonsoAliaga/BetterHeads/wiki/Add-custom-categories)
++ [Hooks & Supported plugins](https://github.com/AlonsoAliaga/BetterHeads/wiki/Hooks-&-Supported-plugins)
 ## Developer API
 + [BetterHeadsAPI](https://github.com/AlonsoAliaga/BetterHeads/wiki/BetterHeadsAPI)
