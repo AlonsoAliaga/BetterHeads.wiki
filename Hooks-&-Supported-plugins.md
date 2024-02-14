@@ -12,7 +12,7 @@ This is due to limited API available, I cannot add a custom one,\
 but use one that already exists and is not in use.
 #### DeluxeMenus v1.14.1 and newer ([Download from Jenkins](https://ci.extendedclip.com/job/DeluxeMenus/))
 You can use the prefix in material line `Material: "betterheads-"`
-Available options are:
+#### Available options are:
 - `betterheads-ID`\
 Returns the head with specified ID.\
 Example: `betterheads-1000`
@@ -31,7 +31,7 @@ Returns a random head in the provided range.\
 Example: `betterheads-randomheadinrange-1000,1010`
 ### 💎 [zMenu](https://www.spigotmc.org/resources/110402/) (🔰 Since BetterHeads v2.0-BETA)
 You can use the prefix in material line `material: "betterheads:"`
-Available options are:
+#### Available options are:
 - `betterheads:ID`\
 Returns the head with specified ID.\
 Example: `betterheads:1000`
