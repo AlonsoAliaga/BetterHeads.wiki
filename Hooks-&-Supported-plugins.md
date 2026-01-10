@@ -51,6 +51,8 @@ Example: `betterheads:randomheadinrange-1000,1010`
 
 ## Additional features
 ### 💎 [AlonsoLib](https://alonsoaliaga.com/AlonsoLib)  (🔰 Since BetterHeads v2.0-BETA)
+> :warning: **This plugin is NOT required if you are using a PaperMC (or fork) server.**
+
 Allows you to shift-click head to receive information and a direct link to view it in website.
 ### 💎 Vault + economy plugins
 Allows you to purchase heads using your balance.
