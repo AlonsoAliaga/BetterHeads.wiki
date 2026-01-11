@@ -4,7 +4,40 @@ If you are a developer and want to support BetterHeads,\
 take a look at the [**DeveloperAPI**](https://github.com/AlonsoAliaga/BetterHeads/wiki/BetterHeadsAPI) of our plugin.
 
 ### 💎 [BetterCaptcha](https://alonsoaliaga.com/BetterCaptcha)
-Allows using heads in the captcha gui using the identifier `betterheads-`
+Allows using heads in the captcha gui.
+#### The `Items` section
+The `items` section support using the format `BETTER_HEADS|<ID>`, works together with other types.\
+In the next example, the plugin will show three random heads from the list provided.
+```java
+Captchas:
+  example-of-random-better-head:
+    Enabled: true
+    Type: "RANDOM" //Any type you want.
+    Title: "&8Click the {NAME}!"
+    Amount: 3 //Any number greater than 1 and lower or equal than 54
+    Time: 10
+    Items:
+    - "BETTER_HEADS|2547"
+    - "BETTER_HEADS|586"
+    - "BETTER_HEADS|15636"
+    - "BETTER_HEADS|543"
+    - "BETTER_HEADS|23"
+    - "BETTER_HEADS|876"
+    - "BETTER_HEADS|3567"
+    - "BETTER_HEADS|187"
+    - "BETTER_HEADS|764"
+```
+#### The `Type` option:
+In the next example, the plugin will choose the specified amount of heads (random) and display them in the gui.
+```java
+Captchas:
+  example-of-ten-better-heads:
+    Enabled: true
+    Type: "BETTER_HEADS"
+    Title: "&8Click the {NAME}!"
+    Amount: 10 //Any number greater than 1 and lower or equal than 54
+```
+
 ### 💎 [DeluxeMenus](https://www.spigotmc.org/resources/11734/) (🔰 Since BetterHeads v2.0-BETA)
 #### DeluxeMenus v1.14.0 and older
 You can use the prefix in material line `Material: "hdb-"`\
