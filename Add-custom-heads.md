@@ -1,11 +1,16 @@
 # Add custom heads
-### :warning: This guide is for BetterHeads 2.0-BETA and newer.
+> [!WARNING]
+> ⚠️ This guide is for BetterHeads 2.0-BETA and newer.
+
+> [!IMPORTANT]
+> The ID you use **MUST BE** greater or equal than 500000 (five hundred thousand).
+
 To add custom heads follow the next format:
 ```yaml
 Heads: #This is heads category. Do not modify!
-  '1': #This is the ID of the head, this is a default head with ID 1.
+  '500000': #This is the ID of the head, this is a default head with ID 1.
     Name: '@ Icon' #Name of the head
-    Id: 1 #The ID again
+    Id: 500000 #The ID again
     UUID: e978ac35-5f37-4f57-833c-5d6983afa18d #Create a random UUID on https://alonsoaliaga.com/RandomUUID
     Category: alphabet #The category identifier. MAKE SURE IT EXISTS and is LOWERCASE
     Texture: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZGFkNDQ4OTkxMjAxNmYwZjkyOTVmMWYzYTc4MGY2NDFjOGE3MmVkYTExMDMyNjQzZjdkYmQ2MTljMTAxMDczYSJ9fX0=" #The texture
@@ -15,7 +20,8 @@ Heads: #This is heads category. Do not modify!
 ```
 When adding new head remember that:
 ## ID
-Must be a number and unique. For custom heads start from id 500000.
+Must be a number and unique. For custom heads start from id **500000**.\
+This is required to prevent conflicts and help migrations!
 ## UUID
 Must be a valid unique id. Create a random one [clicking here](https://alonsoaliaga.com/RandomUUID).
 ## Category
